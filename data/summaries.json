@@ -75,5 +75,18 @@
    "permits_issued": 474,
    "valuation": 67908649
   }
+ },
+ "2026-11": {
+  "rib_mountain": {
+   "valuation": 104000
+  },
+  "schofield": {
+   "permits_issued": 16,
+   "valuation": 4165537
+  },
+  "wausau": {
+   "permits_issued": 321,
+   "valuation": 7209176
+  }
  }
 }
