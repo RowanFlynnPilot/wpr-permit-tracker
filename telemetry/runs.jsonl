@@ -9,3 +9,4 @@
 {"ts": "2026-11-12T21:19:15.055166+00:00", "report_month": "2026-09", "fetch_status": "no_new_report", "duration_s": 2.2}
 {"ts": "2026-11-19T22:14:27.145297+00:00", "report_month": "2026-10", "fetch_status": "ok", "bytes": 162713, "records_parsed": 474, "grand_total": 474, "verified": true, "new_records": 474, "geocode_calls": 474, "geocode_unmatched": 35, "published": 1673, "duration_s": 643.5}
 {"ts": "2026-12-13T05:36:28.792687+00:00", "report_month": "2026-11", "fetch_status": "ok", "bytes": 135212, "records_parsed": 321, "grand_total": 321, "verified": true, "new_records": 321, "geocode_calls": 321, "geocode_unmatched": 22, "published": 1954, "duration_s": 370.9}
+{"ts": "2026-12-19T18:12:33.127237+00:00", "report_month": "2026-11", "fetch_status": "no_new_report", "duration_s": 0.9}
